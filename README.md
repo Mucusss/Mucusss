@@ -4,7 +4,7 @@
  </p>
 <div align="center">
 <table><tr><td> 
- 〈 6𝓌7 𝑠𝑝/𝑠𝑥6𝑠𝑥2𝑠𝑥9 ༉ 𝐿𝐸𝒱𝐹 𝓂𝑒𝓁-𝓈𝒶𝓃𝑔 〉
+ 〈 6𝓌7 𝑠𝑝/𝑠𝑥6𝑠𝑥2𝑠𝑥9 ༉ 𝐿𝐸𝒱𝐹 𝓂𝑒𝓁-𝓈𝒶𝓃𝑔 𝒸𝒽𝒶𝑜𝓉𝒾𝒸 𝑔𝑜𝑜𝒹 ✧〉
   </td></tr></table> 
  
   ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=222812843.222812843&left_text=villagers&left_color=%239C0D15&right_color=%23372F32&radius=4)
