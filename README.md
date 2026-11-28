@@ -8,7 +8,10 @@
   </td></tr></table> 
  
  ✦ ╰ ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=222812843.222812843&left_text=villagers&left_color=%239C0D15&right_color=%23372F32&radius=10) ╮. ࿔
+
+ <img width="500" height="281" alt="pinnsaver_7ce8a47421620174b11f778c768c6cd1" src="https://github.com/user-attachments/assets/04cfa145-bc9e-4f3f-8c7b-89221ad2567b" />
+
   <details> 
 <summary><b>ｄａｒｌｉｎｇ</b></summary> 
-   ℑ'𝔩𝔩 𝔣𝔢𝔢𝔡 《𝔥𝔢𝔯》 @murrrito
+  ༺ ℑ'𝔩𝔩 𝔣𝔢𝔢𝔡 𝔥𝔢𝔯 @murrrito ♡ <img width="70" height="48" alt="изображение-Photoroom(3)" src="https://github.com/user-attachments/assets/8404934b-adb1-4bf2-ac5e-9adaafac28fd" /> ᠀ 𓆱
 <br>
