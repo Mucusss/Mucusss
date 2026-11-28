@@ -1,7 +1,6 @@
 # $$\mathsf{\color{#e6dccd}⠀⠀⠀⠀⠀✧ \color{#ae0d3d} ⠀ ꧖ \color{#4d0b1f} \color{#f4b0c5}⠀ .⠀⠀✦\color{#ad1e27} ⠀ ⠀⠀⠀・ 🍷࿔⠀⠀\color{#4d0b1f}⠀⠀✦⠀\color{#f4b0c5}⠀.\color{#8d2c3e}⠀⠀᠀ \color{#ae0d3d}⠀⠀ ؄ \color{#e6dccd}⠀✧ }$$
 <p align="center"> 
-<img width="170" height="414" alt="4f3af13ff31d232334d5b00054d0ca70" src="https://github.com/user-attachments/assets/d9c41c5a-9cfe-434a-a905-42f64f6fd108" />
-<img width="500" height="414" alt="ce9f6a7f5fc9206ed9ad60606dad7764" src="https://github.com/user-attachments/assets/4090b4fc-adb7-4813-8408-30b1b5b06ccb" />
+<img width="680" height="414" alt="фроксы яблоко2" src="https://github.com/user-attachments/assets/f9e73cfa-5cae-4e21-b2df-6b2e625de99d" />
  </p>
 <div align="center">
 <table><tr><td> 
