@@ -10,5 +10,5 @@
  ✦ ╰ ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=222812843.222812843&left_text=villagers&left_color=%239C0D15&right_color=%23372F32&radius=10) ╮. ࿔
   <details> 
 <summary><b>ｄａｒｌｉｎｇ</b></summary> 
-   ℑ'𝔩𝔩 𝔣𝔢𝔢𝔡 [𝔥𝔢𝔯] [(https://github.com/murrrito)
+   ℑ'𝔩𝔩 𝔣𝔢𝔢𝔡 《𝔥𝔢𝔯》 @murrrito
 <br>
