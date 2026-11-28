@@ -19,7 +19,7 @@
 
   <details> 
 <summary><b>ｄａｒｌｉｎｇ</b></summary> 
-  ༺ ℑ'𝔩𝔩 𝔣𝔢𝔢𝔡 𝔥𝔢𝔯 [@murrrito](https://github.com/murrrito) ♡ 
+  ༺ ℑ'𝔩𝔩 𝔣𝔢𝔢𝔡 𝔥𝔢𝔯 **[@murrrito](https://github.com/murrrito)** ♡ 
   
   ⠀꧖ <img width="70" height="48" alt="изображение-Photoroom(3)" src="https://github.com/user-attachments/assets/8404934b-adb1-4bf2-ac5e-9adaafac28fd" /> ᠀ 
   
